@@ -1,0 +1,58 @@
+.footer {  
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing:auto;
+    font-weight:100%;
+    font-style:normal;
+   
+    
+    text-align:center;
+    color:white;
+  
+    background-color: black;
+    
+    padding:2%;
+    }
+  
+  .insta,.mail{
+    margin:2%;
+  }
+   
+
+ .foto_pers{
+  
+  margin-bottom:5%;
+  margin-left:2%;
+  margin-right:2%;
+  width:45%;
+  border-radius: 20px 20px 20px 20px;
+  float:left;
+ 
+
+ }
+
+
+ .spiegazione{
+  margin-left:50%;
+  margin-top:5%;
+  margin-right:3%;
+
+
+ }
+ .title{
+  text-align: center;
+  font-family: 'Raleway', sans-serif;
+  background-color: white;
+  text-decoration:none;
+  font-size: 20pt;
+  font-weight:400;
+
+ }
+ 
+ .testo{
+  text-align:justify;
+  font-family: 'Raleway', sans-serif;
+  font-size:14pt;
+  line-height: 1.5;
+  
+ }
+

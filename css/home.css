@@ -1,0 +1,88 @@
+
+/* Navbar */
+nav {
+  text-align: center;
+  font-family: 'Raleway', sans-serif; /*cambio font*/
+  background-color: whitesmoke;
+  text-decoration:none;
+  font-size: 20pt;
+  font-weight:400;
+  padding:1%;
+ 
+}
+
+/*SPAZIATURA*/ 
+nav li a {
+  text-decoration: none;
+  color: black;
+  margin:80pt;
+ 
+  
+}
+
+nav li a:hover{
+  text-decoration: underline
+ 
+}
+
+nav li  {
+  display: inline-block;
+}
+
+
+body{
+  height:100%;
+ 
+}
+
+/*titolo della pagina*/
+.titolo{
+  text-align:center; /* allineo il titolo al centro della pagina */ 
+  margin-top:4%;
+  margin-bottom:0px;
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70pt;
+}
+
+/*slogan del brend sotto al titolo*/
+.slogan{
+  margin-top:0;
+  text-align:center;/* distribuisco il testo al centro*/
+  font-family: "Great Vibes", cursive;
+  font-weight:400;
+  font-size: 30pt;
+}
+
+
+/* testo diviso in paragrafi*/
+.paragrafo_1,.paragrafo_2,.paragrafo_3 {
+  text-align: center; /*allineo il testo al centro*/
+  font-family: 'Raleway', sans-serif; 
+  font-size:18pt;
+  background-color: white;
+  text-decoration:none;
+  margin:5%; /*inserisco un pò di margine*/
+  line-height: 1.5; /* aumento l'interlinea tra le righe*/ 
+}
+
+
+
+.footer1 {  
+  font-family: "Raleway", sans-serif;
+  font-style:normal;
+ 
+  
+  text-align:center;
+  color:white;
+
+  background-color: black;
+  
+  padding:2%;
+  }
+
+.insta,.mail{
+  margin:2%;
+}
+ 

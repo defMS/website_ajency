@@ -1,0 +1,70 @@
+
+
+.titolo1_spiegazione, .titolo2_spiegazione{
+	text-align:center;
+	font-family:"Raleway", sans-serif;
+    font-weight:500;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.titolo1_spiegazione{
+	margin-bottom:5%;
+}
+
+.testo_spiegazione{
+	text-align:justify;
+	font-family:"Raleway", sans-serif;
+    font-weight:500;
+    font-style: normal;
+    font-size: 20px;
+	line-height: 1.5;
+
+}
+
+.spiegazione{
+	margin-right:20%;
+	margin-left:20%;
+	margin-top:5%;
+	background-color:rgb(209, 207, 207);
+	border-radius: 20px 20px 20px 20px;
+	padding:3%;
+
+}
+
+
+
+.quiz{
+	margin-right:20%;
+	margin-left:20%;
+	text-align:justify;
+	font-family:"Raleway", sans-serif;
+    font-weight:500;
+    font-style: normal;
+    font-size: 20px;
+	line-height: 1.5;
+	
+
+}
+
+
+#numeroDomanda{
+
+	text-align:center;
+}
+
+#inizia{
+	margin-bottom:10%;
+}
+
+.Ndomanda{
+color:red;
+text-align:center;
+
+position:right
+}
+
+.Tdomanda{
+
+	text-decoration: underline;
+}
